@@ -1,0 +1,6 @@
+{
+  "name": "SpaceFit AI 2",
+  "description": "Your Space. Your Equipment. Your AI Workout. AI-powered personalized home workout platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
